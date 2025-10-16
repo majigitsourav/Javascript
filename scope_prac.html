@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>scope_prac</title>
+</head>
+<body>
+    <script>
+        let greet = "Hello";
+        function changeGreet(){
+            let greet = "Namaste";
+            console.log(greet);
+            function innerGreet(){
+                console.log(greet);
+            }
+
+            innerGreet();
+        }
+        console.log(greet);
+        changeGreet();
+
+
+    </script>
+    
+</body>
+</html>

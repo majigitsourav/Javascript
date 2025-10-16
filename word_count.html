@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Word Count in Paragraph</title>
+</head>
+<body>
+    <p id="paragraph">Lorem ipsum dolor sit amet consectetur adipisicing elit. Asperiores incidunt possimus quia itaque maiores laborum a ea ullam recusandae, reiciendis cum iure ducimus quos sint debitis quaerat reprehenderit repudiandae repellat!.</p>
+    
+    <script>
+            let paragraph = document.getElementById("paragraph");
+            let paraText = paragraph.innerText.trim();
+            let words = paraText.split(/\s+/);
+            let wordCount = words.length;
+            console.log("Total word count:", wordCount);
+            document.body.innerHTML = document.body.innerHTML + "<h2>Total word count:</h2>";
+            document.body.innerHTML = document.body.innerHTML + "<p>" + wordCount + "</p>";
+    </script>
+</body>
+</html>

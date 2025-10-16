@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>This keyword with Arrow Function</title>
+</head>
+<body>
+    <script>
+        const Student = {
+           name : "Sourav Maji",
+           marks : 85,
+           prop:this, // If we want to access the value of prop then widow will be printed
+           getName : function(){
+            console.log(this);  // This will print the object(Student) that basically calling the function
+            return this.name;
+           },
+           getMarks : ()=>{
+            console.log(this);
+            return this.marks; 
+           },
+           getInfo1 : function(){
+            setTimeout(()=>{console.log(this);},2000);
+           },
+
+           getInfo2 : function(){
+            setTimeout(function(){console.log(this);},2000);
+           },
+
+        }
+        Student.getInfo1();  // student object will print
+        Student.getInfo2(); // window object will print
+    </script>
+    
+</body>
+</html>

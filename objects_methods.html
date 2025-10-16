@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Object Methods</title>
+</head>
+<body>
+    <script>
+        const Calculator = {
+            num: 55,
+
+            add : function(a,b){
+               return a+b;
+            },
+
+            sub: function(a,b){
+                return a-b;
+            },
+
+            mul: function(a,b){
+                return a*b;
+            }
+        };
+
+        console.log(Calculator.num);
+        console.log(Calculator.add(10,20));
+        console.log(Calculator.sub(40,20));
+        console.log(Calculator.mul(10,20));
+    </script>
+</body>
+</html>

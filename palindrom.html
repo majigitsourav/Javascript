@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Palindrome</title>
+</head>
+<body>
+    <script>
+        function checkPalindrome(str){
+            let str_len = str.length;
+            let reverse = "";
+            for(let i = str_len-1;i>=0;i--){
+                  reverse = reverse + str[i];
+            } 
+            if(reverse == str){
+                console.log("It is Palindrome");
+            }else{
+                console.log("It is not Palindrome");
+            }
+            
+
+        }
+
+        function isPalindrome(string){
+            let reverse = string.split("").reverse().join("");
+
+            if(reverse == string){
+                console.log("It is Palindrome");
+            }else{
+                console.log("It is not Palindrome");
+            }
+        }
+        let str = prompt("Enter a string:");
+        console.log(isPalindrome(str));
+
+        console.log(checkPalindrome(str));
+    </script>
+    
+</body>
+</html>

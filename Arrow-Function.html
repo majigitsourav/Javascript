@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Arrow Function Demo</title>
+</head>
+<body>
+    <script>
+        const sum = (a,b) => {
+            console.log(a+b);
+        }
+
+        sum(10,20);
+        // If an arrow function takes one element as an argument, then we can ignore paranthesis.
+        const cube = n =>{
+            console.log(n*n*n);
+        }
+
+        cube(3);
+
+        const square = (n) =>{
+            console.log(n*n);
+        }
+
+        square(12);
+        
+
+        //Implicit returns in arrow function
+        const mul = (a,b)=>(a*b);
+
+        console.log(mul(10,20));
+    </script>
+   
+    
+</body>
+</html>

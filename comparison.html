@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Javascript Comparisons</title>
+</head>
+<body>
+    <script>
+        //JavaScript Comparison Operators
+        /*
+        Comparison Operators are used to compare two values.
+
+        Comparison operators always return a boolean value (true or false).
+        ==   Equal to
+        ===  Equal value and equal type
+        !=   Not equal
+        !==  Not equal value or not equal type
+        >    Greater than
+        <    Less than
+        >=   Greater than or equal to
+        <=   Less than or equal to
+        */
+
+        // Demo of equal to (==) --> It compares values for equality
+        let x = 10;
+        console.log(x==10);
+        console.log(x=="10"); //true because type conversion is done
+        console.log(x==8);
+
+        //  Demo of strict equal to (===) --> It compares values and types for equality
+        console.log(x===10);
+        console.log(x==="10"); //false because types are different
+        console.log(x===8);
+
+        // Demo of not equal to (!=) --> It compares values for inequality
+        console.log(x!=10);
+        console.log(x!="10"); //false because type conversion is done
+        console.log(x!=8);
+
+        //  Demo of strict not equal to (!==) --> It compares values and types for inequality
+        console.log(x!==10);
+        console.log(x!=="10"); //true because types are different
+        console.log(x!==8);
+
+        // Demo of greater than (>) --> It compares values for greater than
+        console.log(x>10);
+        console.log(x>"10"); //false because types are different
+        console.log(x>8);
+
+        // Demo of less than (<) --> It compares values for less than
+        console.log(x<10);
+        console.log(x<"10"); //false because types are different
+        console.log(x<8);
+
+        // Demo of greater than or equal to (>=) --> It compares values for greater than or equal to
+        console.log(x>=10);
+        console.log(x>="10"); //false because types are different
+        console.log(x>=8);
+
+        // Demo of less than or equal to (<=) --> It compares values for less than or equal to
+        console.log(x<=10);
+        console.log(x<="10"); //false because types are different
+        console.log(x<=8);
+
+        
+
+    </script>
+    
+</body>
+</html>

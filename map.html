@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        let numbers = [1,2,3,4];
+        let double = [];
+        for(let i of numbers){
+            double.push(i*i);
+        }
+        console.log(double);
+        let double_new = numbers.map((num)=> num *num);
+        console.log(double_new);
+
+        let indexed = numbers.map((num,index) => num * index);
+        console.log(indexed);
+
+        arr1 = ["1","2","3","4"];
+        let numarray = arr1.map((num) => parseInt(num));
+        console.log(numarray);
+
+        let users = [
+             { name: "Alice",age:20},
+             { name: "Bob",age:23},
+             { name: "Sourav",age:25},
+
+        ];
+        let ages = users.map((user) => user.age);
+        console.log(ages);
+
+        let products = [
+           {name:"Laptop",price:1000},
+           {name:"Phone",price:500},
+           {name:"Tablet",price:300},
+
+        ]
+        let discount = products.map((product) => (product.price * 70)/100);
+        console.log(discount);
+
+        products1 = products.map((i) =>({
+            ...i,
+            discount: i.price * 0.3,
+        }));
+
+        console.log(products1);
+
+        let fruits = ["apple","banana","cherry","apricot"];
+        let filter = fruits.filter((word) => word.startsWith("a"));
+        console.log(filter);
+
+
+        let map = fruits.map((word) => word.toUpperCase());
+        console.log(map);
+
+        let filter2 = fruits.filter((words2) => words2.length > 5);
+        console.log(filter2);
+
+
+        const product = [
+            { name: "Laptop", price:1000},
+            { name: "Phone", price:500},
+            { name: "Tablet", price:300},
+
+        ];
+        const expensives = product.filter(
+          (p) => p.price > 500  
+        );
+        console.log(expensives);
+        console.log(product.name);
+
+        
+    </script>
+    
+</body>
+</html>

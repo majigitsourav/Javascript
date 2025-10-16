@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cook Promise</title>
+</head>
+<body>
+    <script>
+        function chopVegetables(){
+            return new Promise((resolve) =>{
+                setTimeout(()=>{
+                    resolve("vegetables chopped");
+                },1000);
+            });
+        }
+
+        function cookVegetables(){
+            return new Promise((resolve) =>{
+                setTimeout(()=>{
+                    resolve("vegetables cooked");
+                },2000);
+            });
+        }
+        function serveMeal(){
+            return new Promise((resolve) =>{
+                setTimeout(()=>{
+                    resolve("Meal served");
+                },3000);
+            });
+        }
+        chopVegetables().then((step1)=>{
+            console.log(step1);
+            return cookVegetables();
+        })
+        .then((step2)=>{
+            console.log(step2);
+            return serveMeal();
+        })
+        .then((step3)=>{
+            console.log(step3);
+            console.log("Dinner is ready!");
+        })
+        .catch((error)=>{
+            console.error("Something went wrong:",error);
+
+        })
+
+    </script>
+    
+</body>
+</html>

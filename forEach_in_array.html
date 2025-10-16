@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ForEach in Array</title>
+</head>
+<body>
+    
+    <script>
+        let numbers = [10,20,30,40];
+        
+
+        let printNumber = function(ele){
+             console.log(ele);
+        }
+        numbers.forEach(printNumber);
+        
+        
+        let city = ["Kolkata","Mumbai","Chennai"];
+
+        city.forEach(function(c){
+            console.log(c);
+        })
+
+
+        city.forEach((e)=>{
+            console.log(e)
+        })
+
+        //forEach useing in array of object
+        let arr = [
+           { 
+            name : "Sourav",
+            age : 25,
+           },
+           { 
+            name : "Santu",
+            age : 26,
+           },
+           { 
+            name : "Pulak",
+            age : 27,
+           },
+        ];
+
+        arr.forEach((student)=>{
+            console.log(student);
+            console.log(student.name);
+            console.log(student.age);
+        })
+    </script>
+    
+</body>
+</html>

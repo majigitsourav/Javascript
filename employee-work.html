@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Employee Work hour</title>
+</head>
+<body>
+    <script>
+         const employee = {
+            name:"Sourav",
+            status:"Active",
+            work_hr : [8,9,8,8,7]
+         };
+         const calWorkHour = (emp)=>{
+            let total_hr = 0;
+            for(let h of emp.work_hr){
+                total_hr = total_hr+h;
+            }
+            console.log(emp.status);
+            console.log(total_hr);
+
+         }
+         calWorkHour(employee);
+    </script>
+    
+</body>
+</html>

@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <ul id="nav">
+        <li>Home</li>
+        <li>About</li>
+        <li>Services</li>
+        <li>Contact</li>
+    </ul>
+    <h2>Dom Style</h2>
+    <input type="text" id="" name="name"placeholder="name" style="background-color:pink;color:pink;font-size:10px;">
+
+    <script>
+        div1 = document.createElement("div");
+        console.log(div1);
+        div1.innerHTML="<h1>Welcome</h1>";
+        document.body.appendChild(div1);
+        div1.id="title1";
+        console.log(div1);
+
+        var ul=document.getElementById("nav");
+        var li=document.createElement("li");
+        li.innerHTML="News";
+        ul.appendChild(li);
+
+        console.log(ul.textContent);
+
+        document.querySelector('input').style.border = '1px solid black';
+        document.querySelector('input').style.padding = '5px';
+        document.querySelector('input').style.width = '200px';
+        document.querySelector('input').style.height = '30px';
+        document.querySelector('input').style.fontSize = '16px';
+        document.querySelector('input').style.margin  = '10px';
+        document.querySelector('input').style.borderRadius = '5px';
+
+    </script>
+</body>
+
+
+
+</html>

@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Map Function</title>
+</head>
+<body>
+     <script>
+        let num = [1,2,3,4];
+        let double_num = num.map((ele)=>{
+            return ele*2;
+        })
+
+        console.log(double_num);
+
+
+        let student = [{name:"Sourav Maji",marks:90},{name:"Amit Pramanik",marks:80},{name:"Arup Bhowmik",marks:95}];
+
+        let gpa = student.map((stu)=>{
+            return stu.marks/10;
+        })
+
+        console.log(gpa);
+
+        student.forEach((stu)=>{
+            stu.cgpa = stu.marks/10; 
+        });
+        console.log(student);
+     </script>
+    
+</body>
+</html>

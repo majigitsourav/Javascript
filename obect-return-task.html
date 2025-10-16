@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Object return task</title>
+</head>
+<body>
+    <script>
+        function studentDetails(name,...marks){
+            let total = 0;
+            let student = {};
+            for(let val of marks){
+                //console.log(val);
+                total += val;
+            }
+            //console.log(total);
+            //console.log(typeof total)
+            let avg = total/marks.length;
+           // console.log(name);
+           // console.log(marks);
+           // console.log(avg);
+            student.sname = name;
+            student.smarks = marks;
+            student.average = avg;
+
+            console.log(`Name: ${student.sname}, Marks: ${student.smarks}, Average: ${student.average}`);
+
+        }
+
+        studentDetails("Sourav Maji",78,87,90);
+        studentDetails("Arup Bhowmik",67,65,95);
+        studentDetails("Prabal Jana",81,77,62,58);
+    </script> 
+    
+</body>
+</html>

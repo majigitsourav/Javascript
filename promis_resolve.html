@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        const Promise1 = new Promise((resolve,reject)=>{
+            let user = "Sourav";
+            if(user == "Sourav"){
+                resolve("Welcome Sourav");
+            }else{
+                reject("Access denied!");
+            }
+
+        });
+
+        promise1.then((res)=>{
+            console.log("Access granted!",res);
+        });
+
+        promise1.catch((res)=>{
+            console.log("Access denied!",res);
+        })
+    </script>
+    
+</body>
+</html>

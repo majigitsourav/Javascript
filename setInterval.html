@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Set Interval Demo</title>
+</head>
+<body>
+    <script>
+       // <!-- console.log("Hi There !");
+
+        //let id1 = setInterval(()=>{
+        //    console.log("This ITS");
+       // },2000);
+
+        //let id2 = setInterval(()=>{
+        //    console.log("Hello");
+      //  },3000);
+
+       // console.log(id1);
+       // console.log(id2); -->
+
+        //clearInterval(id1); --> For stopping the function
+        //clearInterval(id2); --> For stopping the function
+        const bg_color = ["red","green","blue","yellow"];
+        const body = document.body;
+        let color_index = 0
+        let id = setInterval(()=>{
+           body.style.backgroundColor = bg_color[color_index];
+           color_index++;
+        },2000);
+    </script>
+    
+</body>
+</html>

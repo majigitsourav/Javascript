@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>For-in-loop</title>
+</head>
+<body>
+    <script>
+        let user = {  // user is Object here. 
+            name: "Sourav Maji",
+            age : 25,
+            city : "Kolkata",
+        };
+        for(let key in user){
+            console.log(`${key}:${user[key]}`);
+        }
+
+        // Practice
+        let employee = {
+            fname : "Amit",
+            lname : "Das",
+            age : 23,
+            city : "Delhi",
+        }
+
+        for(let i in employee){
+            console.log(`${i} : ${employee[i]}`);
+            console.log(i + ':' + employee[i]);
+        }
+
+         for(let i in employee){
+           
+            console.log(i + ':' + employee[i]);
+        }
+        
+        let names = ["Sourav","Suman","Prabal","Arup"];
+        for(let i in names){
+            console.log(names[i]);
+        }
+
+    </script>
+    
+
+    
+</body>
+</html>

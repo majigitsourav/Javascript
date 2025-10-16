@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Let Keyword Demo</title>
+</head>
+<body>
+    <script>
+        let name = "Sourav";
+         //let name = "Rajesh"; --> we can not redeclare a variable using let
+        name = "Rajesh";  // we can reassign a variable using let
+        console.log(name);
+
+        {
+            let age = 25;
+            console.log(age);
+        }
+        //Variables declared with let have Block Scope
+        //console.log(age);  // This will cause an error because age is not defined outside the block
+
+        let city = "Kolkata";
+        console.log(city);
+        {
+            let city = "Mumbai";
+            console.log(city);
+        }
+        console.log(city);
+
+    </script>
+    
+</body>
+</html>

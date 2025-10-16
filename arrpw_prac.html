@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Arrow Function</title>
+</head>
+<body>
+    <script>
+        const add1 = (a,b) =>{
+            return a+b;
+        }
+
+        console.log(add1(10,20));
+
+        const addshort = (a,b)=> a+b;
+
+        console.log(addshort(30,90));
+
+        const person = {
+            name : "Sourav",
+            greet : function(){
+                setTimeout(()=>{
+                    console.log("Hi, I am "+this.name);
+                },2000);
+            }
+        };
+
+        person.greet();
+
+        const greet1 = (name,...rest)=>{
+            for(let i = 0;i<rest.length;i++){
+                console.log(name,rest[i]);
+            }
+        };
+        greet1("hello","sourav","Bob","Jon");
+
+        
+    </script>
+    
+</body>
+</html>

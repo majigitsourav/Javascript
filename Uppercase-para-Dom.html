@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Paragraph in Uppercase</title>
+</head>
+<body>
+    <div id="container">
+        <h1>Paragraph Written Manually</h1>
+        <p id="para1">Count the occurrences of each letter in the string "Hello, World!"</p>
+        
+        
+
+    </div>
+
+    <script>
+        let myPara = document.getElementById("para1");
+        let myParaText = myPara.innerText;
+        
+        let myDocument = document.getElementById("container");
+        myDocument.innerHTML = myDocument.innerHTML + "<h2>Paragraph Printing By DOM</h2>";
+        myDocument.innerHTML = myDocument.innerHTML + "<p>" + myParaText + "</p>";
+
+        let upperPara = myParaText.toUpperCase();
+        myDocument.innerHTML = myDocument.innerHTML + "<h2>Uppercase Paragraph Printing By DOM</h2>";
+        myDocument.innerHTML = myDocument.innerHTML + "<p>" + upperPara + "</p>";
+        //console.log(myParaText);
+        //console.log(myParaText.toUpperCase());
+
+
+    </script>
+    
+</body>
+</html>

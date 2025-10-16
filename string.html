@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>String in JavaScript</title>
+</head>
+<body>
+    <script>
+        //In JavaScript, strings can be defined using single quotes, double quotes, or backticks.
+        let name1 = "Sourav Maji";
+        console.log(name1);
+        let name2 = 'Rajesh Kumar Maji';
+        console.log(name2);
+        /* Template Strings
+        Templates were introduced with ES6 (JavaScript 2016).
+
+        Templates are strings enclosed in backticks (`This is a template string`).
+
+        Templates allow single and double quotes inside a string:*/
+        let str3 = `He's often called "Amit"`;
+        console.log(str3);
+
+        //To include both single and double quotes in a string, you must escape one type of quote:
+        let str4 = 'Amit\'s friend is "Rajesh"';
+        console.log(str4);
+
+        let str5 = "Amit's friend is 'Rajesh'";
+        console.log(str5);
+        //Template literals can contain placeholders. These are indicated by the dollar sign and curly braces (${expression}).
+        let firstName = "Sourav";
+        let lastName = "Maji";
+        let fullName = `${firstName} ${lastName}`;
+        console.log(fullName);
+
+        //Template literals can also be multi-line
+        let str6 = `This is a string
+        that spans multiple
+        lines.`;
+        console.log(str6);
+
+        //Length Calculation of String
+        let text = "Hello, World";
+        let len = text.length;
+        console.log(len);
+
+        //String Creation using Object
+        let str_obj = new String("Hello, World!");
+        console.log(str_obj);
+
+        //String Methods
+        // charAt()
+        let text_str = "Sourav Maji";
+        let str_char = text_str.charAt(2);
+        console.log(str_char);
+        //charCodeAt()  --> returns the Unicode of the character at the specified index
+        let str_charCode = text_str.charCodeAt(2);
+        console.log(str_charCode);
+
+        // at() --> returns the character at the specified index
+        let str_at = text_str.at(2);
+        console.log(str_at);
+        //Using negative numbers with at() will count back from the last string character.
+        let n_str = text_str.charAt(text_str.length-2);
+        console.log(n_str);
+
+        let n_str1 = text_str.at(-2);
+        console.log(n_str1);
+
+        //Property Access
+        let t = "";
+        let str_prop = text_str[3]; // If we use t instead of text_str, it will be undefined
+        console.log(str_prop);
+
+        text_str[3] = "k"; // This will not change the string as strings are immutable
+        console.log(text_str);
+
+        //String Concatenation --> concat() --> It joins two or more strings
+        let str1 = "Sourav";
+        let str2 = "Maji";
+        let myName = str1.concat(" ",str2);
+        console.log(myName);
+
+        //Extracting Sting Parts
+        // slice(start, end) method
+        //The method takes two parameters: start position, and end position(end not included).
+        let sliced = text_str.slice(0, 6);
+        console.log(sliced);
+        //If a parameter is negative, the position is counted from the end of the string.
+        let sliced1 = text_str.slice(-4, -1);
+        console.log(sliced1);
+
+        //substring(start, end) method
+        //The method takes two parameters: start position, and end position(end not included).
+        let sub_str = text_str.substring(0, 6);
+        console.log(sub_str);
+        //If a parameter is negative, the position is counted from the end of the string.
+        let sub_str1 = text_str.substring(-4, -2);
+        console.log(sub_str1);
+        //UpperCase and LowerCase Method
+        let up_str = text_str.toUpperCase();
+        console.log(up_str);
+        let low_str = text_str.toLowerCase();
+        console.log(low_str);
+
+        //trim() method --> removes whitespace from both ends of a string
+        let str7 = "   Hello, World!   ";
+        console.log(str7.trim());
+
+        //trimStart() method --> removes whitespace from the beginning of a string
+        console.log(str7.trimStart());
+
+        //trimEnd() method --> removes whitespace from the end of a string
+        console.log(str7.trimEnd());
+
+        //padStart() method --> pads a string with another string (multiple times, if needed) until the resulting string reaches the given length. The padding is applied from the start (left) of the current string.
+        let str8 = "Hello";
+        console.log(str8.padStart(10, "*"));
+
+        //padEnd() method --> pads a string with another string (multiple times, if needed) until the resulting string reaches the given length. The padding is applied from the end (right) of the current string.
+        console.log(str8.padEnd(10, "*"));
+
+        //repeat() method --> returns a new string with a specified number of copies of the original string
+        let str9 = "Hello ";
+        console.log(str9.repeat(3));
+
+        //replace() method --> replaces a specified value with another value in a string
+        let str10 = "Welcome to India";
+        let new_str10 = str10.replace("India","West Bengal");
+        console.log(new_str10);
+
+        // split() method --> splits a string into an array of substrings
+        let str11 = "Hello, World!";
+        let arr = str11.split(", ");
+        console.log(arr);
+
+        //search() method --> searches a string for a specified value and returns the position of the match
+        let str12 = "Hello, welcome to the world of JavaScript.";
+        console.log(str12.search("JavaScript"));
+        console.log(str12.search("Python")); // returns -1 if not found
+
+        console.log(str12.search(/world/)); // using regular expression
+
+        let text_new = "The rain in SPAIN stays mainly in the plain";
+        console.log(text_new.match("ain"));
+        console.log(text_new.match(/ain/)); // using regular expression 
+        console.log(text_new.match(/ain/g)); // using regular expression with global flag
+        console.log(text_new.match(/ain/gi)); // using regular expression with global and case insensitive flag
+        
+
+    </script>
+    
+</body>
+</html>

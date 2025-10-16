@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Logical Operators</title>
+</head>
+<body>
+    <script>
+        //Logical And Demo
+        let a = true;
+        let b = false;
+        let c = a && b; 
+        console.log(c);
+
+        //Logical Or Demo
+        let d = true;
+        let e = false;
+        let f = d || e;
+        console.log(f);
+
+        //Logical Not Demo
+        let g = true;
+        let h = !g;
+        console.log(h);
+
+        //Spread Operator Demo
+        let text = "123456";
+        let fc = [...text];
+        console.log(fc);
+
+        //Nullish Coalescing Operator (??)
+        //The ?? operator returns the first argument if it is not nullish (null or undefined).
+        //Otherwise it returns the second argument.
+        let name = null;
+        let defaultName = "Guest";
+        let displayName = name ?? defaultName;
+        console.log(displayName);
+
+        //Ternary Operator Demo
+        let age = 87;
+        let isAdult = (age >= 18) ? "Adult" : "Minor";
+        console.log(isAdult);
+    </script>
+    
+</body>
+</html>

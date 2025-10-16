@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> Object</title>
+</head>
+<body>
+    <script>
+        const Person = {
+            name : "John Doe",
+            greet: function(){
+                console.log('Hello, My name is ${this.name}');
+            },
+        };
+        console.log(Person.greet());
+        const person2 = Object.create(Person);
+        person2.name = "Jane Doe";
+        person2.age = 25;
+        person2.greet();
+    </script>
+    
+</body>
+</html>

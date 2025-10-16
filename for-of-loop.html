@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>For-of-loop</title>
+</head>
+<body>
+    <script>
+        //For-of-loop ==> array 
+        let names = ["Sourav","Suman","Amit","Arup"];
+        for(let i of names){
+            console.log(i);
+        }
+        console.log("-------------------------------");
+        //For-of-loop ==> Object
+        let employee = {
+            name : "Sourav Maji",
+            age : 25,
+            city : "Kolkata"
+        }
+       
+        
+        for(let i of Object.keys(employee)){
+            //console.log(i) // It will print the key only
+            console.log(`${i}:${employee[i]}`);
+        }
+
+        let values_employee = Object.values(employee);
+        console.log(values_employee);
+        console.log(typeof values_employee);
+
+        let key_of_employee = Object.keys(employee);
+        console.log(key_of_employee);
+        console.log(typeof key_of_employee);
+
+
+        console.log("-------------------------------");
+        for(let i = 0;i<key_of_employee.length;i++){
+            let key = key_of_employee[i];
+            console.log(`${key} : ${employee[key]}`);
+        }
+
+        console.log("-------------------------------");
+        console.log("Object to Array");
+        let keysArray = Object.keys(employee);
+        console.log(keysArray);
+
+        console.log("-------------------------------");
+        let valuesArray = Object.values(employee);
+        console.log(valuesArray);
+
+        //key values pair
+        for(let i = 0;i<valuesArray.length;i++){
+           console.log(`${keysArray[i]}:${valuesArray[i]}`);
+        }
+
+
+
+
+    </script>
+    
+</body>
+</html>

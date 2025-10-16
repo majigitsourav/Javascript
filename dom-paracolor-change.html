@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Paragraph Color Change</title>
+</head>
+<body>
+    <p class="para" id="p1">Lorem ipsum dolor sit amet consectetur, adipisicing elit. Perferendis cupiditate impedit neque corporis aut esse delectus, totam doloribus quas eos maiores similique pariatur necessitatibus libero ipsum quis quibusdam vitae corrupti..</p>
+
+    <p class="para" id="p2">Lorem ipsum dolor sit amet consectetur adipisicing elit. Porro doloribus incidunt ea, praesentium velit magni corporis? Inventore quibusdam laudantium necessitatibus, quia hic sint, voluptate pariatur eius ducimus illum soluta reiciendis.</p>
+
+    <p class="para" id="p3">Lorem ipsum dolor sit amet consectetur adipisicing elit. Perferendis, atque? Qui placeat sed eveniet omnis ea nesciunt, neque hic. Unde voluptatem, sed quam nisi impedit reiciendis nostrum? Fugiat, modi at?</p>
+
+    <button id="myButton" style="background-color:blueviolet; color:aliceblue;">Click Me!</button>
+
+    <script>
+        const button = document.getElementById('myButton');
+
+        button.addEventListener('click',function(){
+              const para1 = document.getElementById('p1');
+              const para2 = document.getElementById('p2');
+              const para3 = document.getElementById('p3');
+
+              para1.style.color = "red";
+              para2.style.color = "green";
+              para3.style.color = "blue";
+        })
+    </script>
+    
+</body>
+</html>

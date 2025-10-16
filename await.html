@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>Await Example</h1>
+    <script>
+        function getNum(){
+            return new Promise((resolve, reject) => {
+                setTimeout(() => {
+                    let randNum = Math.floor(Math.random() * 10) + 1;
+                   
+                    console.log("Random Number is :", randNum);
+                    resolve();
+                }, 1000);
+            });
+        }
+        async function demo(){
+            await getNum();
+            await getNum();
+            await getNum();
+            await getNum();
+        }
+        demo();
+
+       let  h1 = document.querySelector("h1");
+       function changeColor(color,delay){
+        return new Promise((resolve, reject) => {
+            setTimeout(()=>{
+                h1.style.color = color;
+                resolve();
+            },delay);
+
+            });
+        }
+
+        async function change(){
+            await changeColor("red",1000);
+            await changeColor("green",1000);
+            await changeColor("blue",1000);
+            await changeColor("orange",1000);
+            await changeColor("purple",1000);
+            await changeColor("pink",1000);
+        }
+
+        change();
+    
+
+
+    </script>
+</body>
+</html>

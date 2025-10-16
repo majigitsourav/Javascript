@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Login Form</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: #f4f6f9;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      margin: 0;
+    }
+
+    form {
+      background: #fff;
+      padding: 20px 25px;
+      border-radius: 8px;
+      box-shadow: 0px 4px 12px rgba(0,0,0,0.1);
+      width: 300px;
+    }
+
+    h3 {
+      text-align: center;
+      margin-bottom: 15px;
+    }
+
+    .input-group {
+      margin-bottom: 15px;
+      display: flex;
+      flex-direction: column;
+    }
+
+    input {
+      width: 100%;
+      padding: 10px;
+      border: 1px solid #ccc;
+      border-radius: 5px;
+      outline: none;
+      transition: border-color 0.3s;
+    }
+
+    input:focus {
+      border-color: #007BFF;
+    }
+
+    button {
+      width: 100%;
+      padding: 10px;
+      background: #007BFF;
+      color: #fff;
+      border: none;
+      border-radius: 5px;
+      cursor: pointer;
+      font-size: 16px;
+    }
+
+    button:hover {
+      background: #0056b3;
+    }
+
+    /* Error messages directly below input */
+    .error {
+      color: red;
+      font-size: 13px;
+      margin-top: 3px;
+      display: inline-block;
+      min-height: 16px; /* keeps space even if empty */
+    }
+  </style>
+</head>
+<body>
+  <form onsubmit="return validateLogin()">
+    <h3>Login</h3>
+
+    <div class="input-group">
+      <input type="text" id="username" placeholder="Username">
+      <span id="userError" class="error"></span>
+    </div>
+
+    <div class="input-group">
+      <input type="password" id="password" placeholder="Password">
+      <span id="passError" class="error"></span>
+    </div>
+
+    <button type="submit">Login</button>
+  </form>
+
+  <script>
+    function validateLogin(){
+      const username = document.getElementById("username");
+      const password = document.getElementById("password");
+      const userError = document.getElementById("userError");
+      const passError = document.getElementById("passError");
+
+      userError.innerText = "";
+      passError.innerText = "";
+      username.style.borderColor = "";
+      password.style.borderColor = "";
+
+      let isValid = true;
+      if(username.value.trim() === ""){
+        userError.innerText = "Username is required";
+        username.style.borderColor = "red";
+        isValid = false;
+      }
+
+      if(password.value.trim() === ""){
+        passError.innerText = "Password is required";
+        password.style.borderColor = "red";
+        isValid = false;
+      }
+
+      if(isValid){
+        alert("Login successful!");
+      }
+      return false; // prevent default form submit for demo
+    }
+  </script>
+</body>
+</html>

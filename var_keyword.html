@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Var Keyword Demo</title>
+</head>
+<body>
+    <script>
+        var name = "Sourav";
+        //var name = "Rajesh";  // we can redeclare a variable using var
+        name = "Rajesh";  // we can reassign a variable using var
+        console.log(name);
+
+        {
+            var age = 25;
+            console.log(age);
+        }
+        //Variables declared with var have Function Scope
+        console.log(age);  // This will not cause an error because age is defined in the function scope
+
+        //Redeclaring a variable using the var keyword can impose problems.
+
+         //Redeclaring a variable inside a block will also redeclare the variable outside the block:
+        var city = "Kolkata";
+        console.log(city);
+        {
+            var city = "Mumbai";
+            console.log(city);
+        }
+        console.log(city);
+
+    </script>
+</body>
+</html>

@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>This Keyword</title>
+</head>
+<body>
+    <script>
+        const Student = {
+            name: "Sourav Maji",
+            age : 24,
+            eng : 94,
+            math: 97,
+            phy : 65,
+
+            getAvg(){
+                console.log(this); // It will print entire object
+                let avg = (this.eng + this.math + this.phy)/3;
+                console.log(`${this.name}'s average marks : ${avg}`);
+            }
+        };
+
+        function getObject(){
+            console.log(this);  // This will print Window object
+        }
+        
+        Student.getAvg();
+
+        getObject();  
+       
+
+    
+    </script>
+    
+</body>
+</html>

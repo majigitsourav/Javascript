@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Loop Practice</title>
+</head>
+<body>
+    <script>
+        let name  = "Sourav Maji";
+        let len = name.length;
+        for(let i = 0;i<len;i++){
+            console.log(name[i]);
+        }
+
+        //Multiplication Table
+        let size = 5;
+        for(let i = 1; i<=size;i++){
+            let row = "";
+            for(let j = 1;j<=size;j++){
+                row += (i*j) + "\t";
+            }
+            console.log(row);
+        }
+
+        //Break Statement
+        for(let i=1;i<=5;i++){
+            for(let j=0;j<=5;j++){
+                if(j==2){
+                    break; 
+                }
+                console.log(`i = ${i}, j = ${j}`);
+            }
+        }
+
+        //Continue Statement
+        for(let i = 1;i<=5;i++){
+            for(let j=0;j<=5;j++){
+                if(j==2){
+                    continue; 
+                }
+                console.log(`i = ${i}, j = ${j}`);
+            }
+        }
+
+        //Foreach loop
+        let fruits = ["Banana", "Orange", "Apple", "Mango"];
+        fruits.forEach(i=>{
+            console.log(i);
+        })
+
+        fruits.forEach(function(i,index){
+            console.log(index + " i "+i);
+        })
+
+        fruits.forEach((i,index,array) => {
+            array[index] = i + "juice";
+        })
+        console.log(fruits);
+    </script>
+    
+</body>
+</html>

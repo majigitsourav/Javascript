@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Some Function Demo</title>
+</head>
+<body>
+    <script>
+        let arr1 = [10,55,21,23];
+        let arr2 = [11,13,17,19];
+        console.log(arr1.some((el)=> el%2==0));
+        console.log(arr2.some((el)=> el%2==0));
+
+        // Check for Negative Numbers
+        let checkArray = [12,-34,67,89];
+        let status_negative = checkArray.some((ele)=>ele < 0);
+        if(status_negative){
+            console.log("Yes Array has negative element");
+        }else{
+            console.log("No. Array has no negative value");
+        }
+
+
+    </script>
+    
+</body>
+</html>

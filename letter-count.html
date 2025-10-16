@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Letter Count</title>
+</head>
+<body>
+    <div id="containr">
+        <p id="myPara">
+            Lorem ipsum dolor, sit amet consectetur adipisicing elit. Voluptatibus esse aspernatur placeat odio, quis vero tempora. Id, perferendis vitae adipisci, ducimus eligendi quam ipsam at deleniti eaque incidunt dolores quibusdam.
+        </p>
+    </div>
+    <script>
+        let para = document.getElementById("myPara");
+        let paraText = para.innerText;
+        let count = 0;
+
+        for (let i = 0; i<paraText.length;i++){
+            let char = paraText[i];
+
+            if((char>='A' && char<='Z')||(char>='a' && char<='z')){
+                count++;
+                console.log(char, count);
+            }
+        }
+        console.log("Total letter count:", count);
+        let myDocument = document.getElementById("containr");
+        myDocument.innerHTML = myDocument.innerHTML + "<h2>Total letter count:</h2>";
+        myDocument.innerHTML = myDocument.innerHTML + "<p>" + count + "</p>";
+    </script>
+    
+</body>
+</html>
+</html>

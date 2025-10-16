@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Const Keyword Demo</title>
+</head>
+<body>
+    <script>
+        const name = "Sourav";
+        //const name = "Rajesh"; --> We cannot redeclare a variable using const
+        //name = "Rajesh";  // we can not reassign a variable using const
+        console.log(name);
+
+        {
+            const age = 25;
+            console.log(age);
+        }
+        //Variables declared with const have Block Scope
+        //console.log(age);  // This will cause an error because age is not defined outside the block
+
+        const city = "Kolkata";
+        console.log(city);
+        {
+            const city = "Mumbai";
+            console.log(city);
+        }
+        console.log(city);
+
+        
+
+    </script>
+    
+</body>
+</html>

@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Function Task </title>
+</head>
+<body>
+    <script>
+        //taking entire string from user
+        /*let str = prompt("Enter a string");
+        function displayArray(str){
+            let words = str.split(" ");
+            for(let ele of words){
+                console.log(ele);
+            }
+        }
+
+        displayArray(str);*/
+
+        //taking single word from user
+        let words_number = Number(prompt("How many words you want to print:"));
+        //console.log(number);
+        function displayWords(words_number){
+            let wordsArray = [];
+            for(let i = 0 ; i < words_number;i++){
+                  wordsArray.push(prompt(`Enter ${i+1} index word:`));
+            }
+            for(let ele of wordsArray){
+                console.log(ele);
+            }
+        }
+
+        displayWords(words_number);
+        
+    </script>
+    
+</body>
+</html>

@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>String Demo</title>
+</head>
+<body>
+    <script>
+        let text_str = " Hello, JavaScript! ";
+        let trimedstr = text_str.trim(); 
+        console.log(trimedstr);
+        let replacedstr = text_str.replace("JavaScript", "World"); 
+        console.log(replacedstr);
+
+        let str1 = "Hello";
+        let str2 = "World";
+        let concatenatedstr = str1.concat(" ", str2); 
+        console.log(concatenatedstr); 
+
+        console.log("includes('JavaScript'):",text_str.includes("JavaScript"));
+        console.log("includes('Python'):",text_str.includes("Python"));
+
+        console.log("indexOf('JavaScript'):",text_str.indexOf("JavaScript"));
+        console.log("indexOf('Python'):",text_str.indexOf("Python"));
+
+        let fruits = "Apple Banana Mango Orange";
+        let splittedstr = fruits.split(" "); 
+        console.log(splittedstr);
+
+        let text = "JavaScript";
+        console.log(text.slice(0, 4));
+        console.log(text.substring(0, 4));
+        console.log(text.substring(4, 6));
+        console.log(text.slice(-3, 4))
+        console.log(text.slice(-3, -1));
+
+        console.log(text.match(/[a-z]+/g));
+        let str4 = "Hello 123 JavaScript 456";
+        console.log(str4.match(/\d+/g));
+
+        let repeatStr = "Hello! ";
+        console.log(repeatStr.repeat(3));
+
+        console.log(str4.search("//JavaScript//"));
+        console.log(str4.indexOf("//JavaScript//",2));
+
+        console.log(str4.startsWith("Hello"));
+        console.log(str4.startsWith("123"));
+        console.log(str4.endsWith("456"));
+
+        let fruits_arr = ["apple", "banana", "mango","cherry","banana","orange","grape"];
+        let hasMango = fruits_arr.includes("mango");
+        console.log("Array includes 'mango':", hasMango);
+
+        let firstbananaIndex = fruits_arr.indexOf("banana");
+        console.log("First occurrence of 'banana' is at index:", firstbananaIndex);
+        
+        let lastbananaIndex = fruits_arr.lastIndexOf("banana");
+        console.log("Last occurrence of 'banana' is at index:", lastbananaIndex);
+
+        let firstThreeFruits = fruits_arr.slice(0, 3);
+        console.log("First three fruits:", firstThreeFruits);
+
+        let fruitsString = ["berry","fig"];
+        let newFruits = fruits_arr.concat(fruitsString);
+        console.log("After concatenation:", newFruits);
+
+        let joinedFruits = newFruits.join(" , ");
+        console.log("Joined fruits:", joinedFruits);
+    </script>
+    
+</body>
+</html>

@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JavaScript Arrays</title>
+</head>
+<body>
+    <script>
+        const fruits = ["Banana", "Orange", "Apple", "Mango"];
+        console.log(fruits);
+        console.log(fruits.length); //Length of array
+        console.log(fruits[0]); //Accessing array element
+        console.log(fruits[2]); //Accessing array element
+
+        const cars = [];
+        cars[0] = "Saab";
+        cars[1] = "Volvo";  
+        cars[2] = "BMW";
+        console.log(cars);
+
+        // Create an array using the Array constructor
+        const city = new Array("New York", "Los Angeles", "Chicago");
+        console.log(city);
+        console.log(city.length); //Length of array
+        console.log(city[1]); //Accessing array element
+        console.log(city[0]); //Accessing array element
+
+        cars[1] = "Totato"; //Modifying array element
+        console.log(cars);
+        console.log(typeof cars); //object      
+        //Array Methods
+        //toString() --> Converts an array to a string of (comma separated) array values
+        let arr_str = cars.toString();
+        console.log(arr_str);
+        console.log(typeof arr_str);
+
+        //Looping Array Element
+        for(let i=0;i<city.length;i++){
+            console.log(city[i]);
+        }
+
+        //using forEach()
+        fruits.forEach(function(item, index, array) {
+            console.log(item, index);
+        });
+
+        //Adding Array Element by using push()
+        fruits.push("Pineapple");
+        console.log(fruits);
+
+        //JavaScript pop() Method --> Removes the last element of an array
+        let last = fruits.pop(); // Returns the popped element
+        console.log(last);
+
+        //Adding new element at the last index by using length property
+        fruits[fruits.length] = "Lemon";
+        console.log(fruits);
+
+        let mixed_arr = ["Sourav Maji",25,"Kolkata",90.08,true];
+        console.log(mixed_arr);
+
+        //JavaScript Array join() Method --> Joins all array elements into a string
+        let join_arr = fruits.join("*");
+        console.log(join_arr);
+
+        //JavaScript Array shift() Method --> Removes the first array element and "shifts" all other elements to a lower index
+        let shiftedArray = fruits.shift(); // Returns the shifted element
+        console.log(shiftedArray);
+        console.log(fruits);
+
+        //JavaScript Array unshift() Method --> Adds a new element to an array (at the beginning), and "unshifts" older elements
+        let newLength = fruits.unshift("Kiwi"); // Returns the new length of the array
+        console.log(newLength);
+        console.log(fruits);
+        //delete operator --> Deletes an array element but does not change the size of the array
+        delete fruits[0];
+        console.log(fruits);
+
+        //concat() --> Joins two or more arrays, and returns a copy of the joined arrays
+        let moreFruits = ["Pineapple", "Lemon"];
+        let allFruits = fruits.concat(moreFruits);
+        console.log(allFruits);
+
+        //Array copyWithin() --> Copies array elements to another position in the array, overwriting the existing values
+        let copyArray = allFruits.copyWithin(5, 1); // Copies to index 5 the elements starting from index 1
+        console.log(copyArray);
+
+        console.log(fruits);
+
+    </script>
+    
+</body>
+</html>

@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Function Demo in JS</title>
+</head>
+<body>
+    <script>
+        function sum(a,b){
+            return a+b;
+        }
+        console.log(sum(10,20));
+        console.log(sum(10,"20"));
+        console.log(sum(10,null));
+        console.log(sum(10,undefined));
+
+        function sum2(a,b){
+            console.log(a+b);
+        }
+        sum2();
+
+        function printName(name){
+            console.log(name);
+        }
+        let name = "sourav maji";
+        printName(name);
+
+        function add(){
+            let total = 0;
+            for(let i = 0;i<arguments.length;i++){
+                total += arguments[i]
+            }
+            return total;
+        }
+        console.log(add(5,10,15,20))
+
+        function arr1(arr){
+            for(let i of arr){
+                console.log(i);
+            }
+        }
+        arr1([1,2,3,4,5]);
+
+        function obj1(obj){
+            for(let key in obj){
+                console.log(`${key}:${obj[key]}`);
+            }
+        }
+        obj1({name:"Sourav",age:"25"});
+
+        let user = {
+            name : "Sourav",
+            age :  25,
+            city : "Kolkata",
+            marks : [60,70,80],
+            address: {
+                streat : "123 main st",
+                city : "Kolkata",
+                state : "West Bengal"
+            }
+        }
+        console.log(user.name);
+        console.log(user.city);
+        console.log(user.address.state);
+
+        for(let i in user){
+            console.log(`${i} : ${user[i]}`);
+            if(typeof(user[i]) == "object"){
+                console.log(`${i}`);
+                for(let j in user[i]){
+                    console.log(`${j}:${user[i][j]}`)
+                }
+            }
+            else{
+                console.log(`${i} : ${user[i]}`);
+            }
+        }
+        function sum3(...arg){
+            let total = 0;
+            for(let i = 0;i<arg.length;i++){
+                total += arg[i];
+            }
+            return total;
+        }
+        console.log(sum3(1,2,3,4,5));
+
+        let arr4 = [1,2,3,4,5];
+        console.log(sum3(...arr4));
+
+        function greet(greetings,...names){
+            return `${greetings}, ${names.join(" and ")}`;
+        }
+        console.log(greet("Hello", "Alice", "Bob", "Charlie"));
+
+
+    </script>
+    
+</body>
+</html>

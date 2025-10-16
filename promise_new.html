@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        console.log("start");
+        function step(data){
+            return new Promise((resolve)=>{
+                setTimeout(()=>{
+                    console.log(data);
+                    resolve();
+
+                },1000);
+            });
+        }
+        step("Step 1")
+        .then(()=>step("Step 2"))
+        .then(()=>step("Step 3"))
+        .then(()=>step("Step 4"));
+
+        console.log("End");
+    </script>
+    
+</body>
+</html>

@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        #hoverBox {
+            background-color: lightblue;
+            width:200px;
+            height:100px;
+            text-align: center;
+            line-height: 100px;
+           
+        }
+     
+    </style>
+</head>
+
+<body>
+    <div id="hoverBox">Hover over me!</div>
+    <script>
+        const hoverBox = document.getElementById('hoverBox');
+
+        hoverBox.addEventListener('mouseover',function(){
+            hoverBox.style.backgroundColor = 'lightgreen';
+            hoverBox.textContent = 'Mouse is here!';
+        });
+
+        hoverBox.addEventListener('mouseout',function(){
+            hoverBox.style.backgroundColor = 'lightblue';
+            hoverBox.textContent = 'Hover here!';
+        })
+
+    </script>
+    
+</body>
+</html>
